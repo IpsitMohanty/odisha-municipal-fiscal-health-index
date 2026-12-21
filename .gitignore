@@ -1,0 +1,12 @@
+*.xlsx
+*.xls
+inspection/
+raw/
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+.vscode/
+Thumbs.db
+desktop.ini
+~$*

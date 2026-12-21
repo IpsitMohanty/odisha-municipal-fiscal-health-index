@@ -1,0 +1,1684 @@
+{
+  "reference_bands": {
+    "a": {
+      "strong_min": 52,
+      "watch_min": 37,
+      "weak_below": 37,
+      "source_or_basis": "own_source_share_of_revenue_pct; workbook portal-basis own-source revenue / total revenue. National 166-corporation range, ULG <500,000 typical share, and illustrative bands as specified."
+    },
+    "b": {
+      "strong_min": 50,
+      "watch_min": 30,
+      "weak_below": 30,
+      "source_or_basis": "own_source_pct_of_expenditure; workbook portal-basis own-source revenue / total expenditure."
+    },
+    "c": {
+      "strong_min": 10,
+      "watch_min": 0,
+      "weak_below": 0,
+      "source_or_basis": "operating_margin_pct; portal-basis operating revenue surplus / total revenue, illustrative bands."
+    },
+    "d": {
+      "strong_max": 0.5,
+      "watch_max": 1.0,
+      "weak_above": 1.0,
+      "source_or_basis": "debt_to_own_source_revenue; total debt / own-source revenue, illustrative bands."
+    },
+    "e": {
+      "strong_min": 2,
+      "watch_min": 1,
+      "weak_below": 1,
+      "source_or_basis": "iscr; portal-basis operating revenue surplus / Interest & Finance Charges; not applicable if interest is zero or missing."
+    },
+    "f": {
+      "strong_min": 100,
+      "watch_min": 25,
+      "weak_below": 25,
+      "source_or_basis": "operating_surplus_to_debt_pct; portal-basis operating revenue surplus / total debt, illustrative bands."
+    },
+    "g": {
+      "strong_max": 0.5,
+      "watch_max": 1.0,
+      "weak_above": 1.0,
+      "source_or_basis": "establishment_to_own_source_ratio; Establishment Expenses / own-source revenue, illustrative bands."
+    }
+  },
+  "cities": {
+    "Bhubaneswar": {
+      "2015-16": {
+        "indicators": {
+          "own_source_share_of_revenue_pct": {
+            "value": 41.486022785854985,
+            "rating": "Watch"
+          },
+          "own_source_pct_of_expenditure": {
+            "value": 40.50020922182957,
+            "rating": "Watch"
+          },
+          "operating_margin_pct": {
+            "value": 21.559904381824047,
+            "rating": "Strong"
+          },
+          "debt_to_own_source_revenue": {
+            "value": 0.0084596542183063,
+            "rating": "Strong"
+          },
+          "iscr": {
+            "value": 222.59982524344065,
+            "rating": "Strong"
+          },
+          "operating_surplus_to_debt_pct": {
+            "value": 6143.168347836264,
+            "rating": "Strong"
+          },
+          "establishment_to_own_source_ratio": {
+            "value": 0.6271527333471285,
+            "rating": "Watch"
+          }
+        },
+        "pillar_ratings": {
+          "Self-reliance": "Watch",
+          "Operating position": "Strong",
+          "Debt capacity": "Strong",
+          "Staff-cost burden": "Watch"
+        },
+        "overall_rating": "Strong",
+        "trend": {
+          "latest_usable_year": "2023-24",
+          "three_year_reference_year": "2020-21",
+          "own_source_revenue_cagr_pct": 15.671077564035318,
+          "total_revenue_cagr_pct": 14.383117572426363
+        },
+        "footnote_flags": [],
+        "audit_status": "Unknown",
+        "source_note": "To be filled from portal Source lines"
+      },
+      "2016-17": {
+        "indicators": {
+          "own_source_share_of_revenue_pct": {
+            "value": 43.30051824303629,
+            "rating": "Watch"
+          },
+          "own_source_pct_of_expenditure": {
+            "value": 43.65670507709461,
+            "rating": "Watch"
+          },
+          "operating_margin_pct": {
+            "value": 25.225249792353832,
+            "rating": "Strong"
+          },
+          "debt_to_own_source_revenue": {
+            "value": 0.0569791162281079,
+            "rating": "Strong"
+          },
+          "iscr": {
+            "value": 150.37204585684083,
+            "rating": "Strong"
+          },
+          "operating_surplus_to_debt_pct": {
+            "value": 1022.4137286474773,
+            "rating": "Strong"
+          },
+          "establishment_to_own_source_ratio": {
+            "value": 0.678879158511815,
+            "rating": "Watch"
+          }
+        },
+        "pillar_ratings": {
+          "Self-reliance": "Watch",
+          "Operating position": "Strong",
+          "Debt capacity": "Strong",
+          "Staff-cost burden": "Watch"
+        },
+        "overall_rating": "Strong",
+        "trend": {
+          "latest_usable_year": "2023-24",
+          "three_year_reference_year": "2020-21",
+          "own_source_revenue_cagr_pct": 15.671077564035318,
+          "total_revenue_cagr_pct": 14.383117572426363
+        },
+        "footnote_flags": [
+          "FN3:Advertisement Tax (42.79% of tax revenue)"
+        ],
+        "audit_status": "Unknown",
+        "source_note": "To be filled from portal Source lines"
+      },
+      "2017-18": {
+        "indicators": {
+          "own_source_share_of_revenue_pct": {
+            "value": 40.55420972791261,
+            "rating": "Watch"
+          },
+          "own_source_pct_of_expenditure": {
+            "value": 45.941020257008695,
+            "rating": "Watch"
+          },
+          "operating_margin_pct": {
+            "value": 35.89802834984987,
+            "rating": "Strong"
+          },
+          "debt_to_own_source_revenue": {
+            "value": 0.1053028272361715,
+            "rating": "Strong"
+          },
+          "iscr": {
+            "value": 135.7828863082356,
+            "rating": "Strong"
+          },
+          "operating_surplus_to_debt_pct": {
+            "value": 840.6101349550248,
+            "rating": "Strong"
+          },
+          "establishment_to_own_source_ratio": {
+            "value": 0.5897581506681302,
+            "rating": "Watch"
+          }
+        },
+        "pillar_ratings": {
+          "Self-reliance": "Watch",
+          "Operating position": "Strong",
+          "Debt capacity": "Strong",
+          "Staff-cost burden": "Watch"
+        },
+        "overall_rating": "Strong",
+        "trend": {
+          "latest_usable_year": "2023-24",
+          "three_year_reference_year": "2020-21",
+          "own_source_revenue_cagr_pct": 15.671077564035318,
+          "total_revenue_cagr_pct": 14.383117572426363
+        },
+        "footnote_flags": [],
+        "audit_status": "Unknown",
+        "source_note": "To be filled from portal Source lines"
+      },
+      "2018-19": {
+        "indicators": {
+          "own_source_share_of_revenue_pct": {
+            "value": 40.34323043534064,
+            "rating": "Watch"
+          },
+          "own_source_pct_of_expenditure": {
+            "value": 41.32492132185796,
+            "rating": "Watch"
+          },
+          "operating_margin_pct": {
+            "value": 29.011694743375116,
+            "rating": "Strong"
+          },
+          "debt_to_own_source_revenue": {
+            "value": 0.1196926812434907,
+            "rating": "Strong"
+          },
+          "iscr": {
+            "value": 67.25914275910809,
+            "rating": "Strong"
+          },
+          "operating_surplus_to_debt_pct": {
+            "value": 600.8067905845618,
+            "rating": "Strong"
+          },
+          "establishment_to_own_source_ratio": {
+            "value": 0.6323466112809972,
+            "rating": "Watch"
+          }
+        },
+        "pillar_ratings": {
+          "Self-reliance": "Watch",
+          "Operating position": "Strong",
+          "Debt capacity": "Strong",
+          "Staff-cost burden": "Watch"
+        },
+        "overall_rating": "Strong",
+        "trend": {
+          "latest_usable_year": "2023-24",
+          "three_year_reference_year": "2020-21",
+          "own_source_revenue_cagr_pct": 15.671077564035318,
+          "total_revenue_cagr_pct": 14.383117572426363
+        },
+        "footnote_flags": [],
+        "audit_status": "Unknown",
+        "source_note": "To be filled from portal Source lines"
+      },
+      "2019-20": {
+        "indicators": {
+          "own_source_share_of_revenue_pct": {
+            "value": 39.33481669591241,
+            "rating": "Watch"
+          },
+          "own_source_pct_of_expenditure": {
+            "value": 57.469409355921975,
+            "rating": "Strong"
+          },
+          "operating_margin_pct": {
+            "value": 57.74946732421308,
+            "rating": "Strong"
+          },
+          "debt_to_own_source_revenue": {
+            "value": 0.1180493509785723,
+            "rating": "Strong"
+          },
+          "iscr": {
+            "value": 155.25104141984082,
+            "rating": "Strong"
+          },
+          "operating_surplus_to_debt_pct": {
+            "value": 1243.6759849917034,
+            "rating": "Strong"
+          },
+          "establishment_to_own_source_ratio": {
+            "value": 0.675464879841061,
+            "rating": "Watch"
+          }
+        },
+        "pillar_ratings": {
+          "Self-reliance": "Watch",
+          "Operating position": "Strong",
+          "Debt capacity": "Strong",
+          "Staff-cost burden": "Watch"
+        },
+        "overall_rating": "Strong",
+        "trend": {
+          "latest_usable_year": "2023-24",
+          "three_year_reference_year": "2020-21",
+          "own_source_revenue_cagr_pct": 15.671077564035318,
+          "total_revenue_cagr_pct": 14.383117572426363
+        },
+        "footnote_flags": [
+          "FN1"
+        ],
+        "audit_status": "Unknown",
+        "source_note": "To be filled from portal Source lines"
+      },
+      "2020-21": {
+        "indicators": {
+          "own_source_share_of_revenue_pct": {
+            "value": 41.14721106199195,
+            "rating": "Watch"
+          },
+          "own_source_pct_of_expenditure": {
+            "value": 48.17782452746756,
+            "rating": "Watch"
+          },
+          "operating_margin_pct": {
+            "value": 27.61165195572117,
+            "rating": "Strong"
+          },
+          "debt_to_own_source_revenue": {
+            "value": 0.0721598843823256,
+            "rating": "Strong"
+          },
+          "iscr": {
+            "value": 106.84539845768758,
+            "rating": "Strong"
+          },
+          "operating_surplus_to_debt_pct": {
+            "value": 929.9426313226807,
+            "rating": "Strong"
+          },
+          "establishment_to_own_source_ratio": {
+            "value": 0.47154607416124206,
+            "rating": "Strong"
+          }
+        },
+        "pillar_ratings": {
+          "Self-reliance": "Watch",
+          "Operating position": "Strong",
+          "Debt capacity": "Strong",
+          "Staff-cost burden": "Strong"
+        },
+        "overall_rating": "Strong",
+        "trend": {
+          "latest_usable_year": "2023-24",
+          "three_year_reference_year": "2020-21",
+          "own_source_revenue_cagr_pct": 15.671077564035318,
+          "total_revenue_cagr_pct": 14.383117572426363
+        },
+        "footnote_flags": [],
+        "audit_status": "Unknown",
+        "source_note": "To be filled from portal Source lines"
+      },
+      "2021-22": {
+        "indicators": {
+          "own_source_share_of_revenue_pct": {
+            "value": 44.12938451967288,
+            "rating": "Watch"
+          },
+          "own_source_pct_of_expenditure": {
+            "value": 49.72695305032674,
+            "rating": "Watch"
+          },
+          "operating_margin_pct": {
+            "value": 15.7299352075707,
+            "rating": "Strong"
+          },
+          "debt_to_own_source_revenue": {
+            "value": 0.0516399366223382,
+            "rating": "Strong"
+          },
+          "iscr": {
+            "value": 75.65854794136345,
+            "rating": "Strong"
+          },
+          "operating_surplus_to_debt_pct": {
+            "value": 690.2610422276514,
+            "rating": "Strong"
+          },
+          "establishment_to_own_source_ratio": {
+            "value": 0.43391036328488014,
+            "rating": "Strong"
+          }
+        },
+        "pillar_ratings": {
+          "Self-reliance": "Watch",
+          "Operating position": "Strong",
+          "Debt capacity": "Strong",
+          "Staff-cost burden": "Strong"
+        },
+        "overall_rating": "Strong",
+        "trend": {
+          "latest_usable_year": "2023-24",
+          "three_year_reference_year": "2020-21",
+          "own_source_revenue_cagr_pct": 15.671077564035318,
+          "total_revenue_cagr_pct": 14.383117572426363
+        },
+        "footnote_flags": [],
+        "audit_status": "Unknown",
+        "source_note": "To be filled from portal Source lines"
+      },
+      "2022-23": {
+        "indicators": {
+          "own_source_share_of_revenue_pct": {
+            "value": 45.6359391763881,
+            "rating": "Watch"
+          },
+          "own_source_pct_of_expenditure": {
+            "value": 59.12820469448031,
+            "rating": "Strong"
+          },
+          "operating_margin_pct": {
+            "value": 28.91422860027185,
+            "rating": "Strong"
+          },
+          "debt_to_own_source_revenue": {
+            "value": 0.0483942817872849,
+            "rating": "Strong"
+          },
+          "iscr": {
+            "value": 129.38789002771136,
+            "rating": "Strong"
+          },
+          "operating_surplus_to_debt_pct": {
+            "value": 1309.213782840221,
+            "rating": "Strong"
+          },
+          "establishment_to_own_source_ratio": {
+            "value": 0.4267100828547316,
+            "rating": "Strong"
+          }
+        },
+        "pillar_ratings": {
+          "Self-reliance": "Watch",
+          "Operating position": "Strong",
+          "Debt capacity": "Strong",
+          "Staff-cost burden": "Strong"
+        },
+        "overall_rating": "Strong",
+        "trend": {
+          "latest_usable_year": "2023-24",
+          "three_year_reference_year": "2020-21",
+          "own_source_revenue_cagr_pct": 15.671077564035318,
+          "total_revenue_cagr_pct": 14.383117572426363
+        },
+        "footnote_flags": [],
+        "audit_status": "Unknown",
+        "source_note": "To be filled from portal Source lines"
+      },
+      "2023-24": {
+        "indicators": {
+          "own_source_share_of_revenue_pct": {
+            "value": 45.37374419005644,
+            "rating": "Watch"
+          },
+          "own_source_pct_of_expenditure": {
+            "value": 51.8455145469093,
+            "rating": "Strong"
+          },
+          "operating_margin_pct": {
+            "value": 23.46731804083094,
+            "rating": "Strong"
+          },
+          "debt_to_own_source_revenue": {
+            "value": 0.0667373789673777,
+            "rating": "Strong"
+          },
+          "iscr": {
+            "value": 116.07807909201468,
+            "rating": "Strong"
+          },
+          "operating_surplus_to_debt_pct": {
+            "value": 774.9785722726018,
+            "rating": "Strong"
+          },
+          "establishment_to_own_source_ratio": {
+            "value": 0.43526287281923026,
+            "rating": "Strong"
+          }
+        },
+        "pillar_ratings": {
+          "Self-reliance": "Watch",
+          "Operating position": "Strong",
+          "Debt capacity": "Strong",
+          "Staff-cost burden": "Strong"
+        },
+        "overall_rating": "Strong",
+        "trend": {
+          "latest_usable_year": "2023-24",
+          "three_year_reference_year": "2020-21",
+          "own_source_revenue_cagr_pct": 15.671077564035318,
+          "total_revenue_cagr_pct": 14.383117572426363
+        },
+        "footnote_flags": [],
+        "audit_status": "Unknown",
+        "source_note": "To be filled from portal Source lines"
+      }
+    },
+    "Cuttack": {
+      "2015-16": {
+        "indicators": {
+          "own_source_share_of_revenue_pct": {
+            "value": 22.79100229474501,
+            "rating": "Weak"
+          },
+          "own_source_pct_of_expenditure": {
+            "value": 23.13438651901888,
+            "rating": "Weak"
+          },
+          "operating_margin_pct": {
+            "value": 15.253048806125577,
+            "rating": "Strong"
+          },
+          "debt_to_own_source_revenue": {
+            "value": null,
+            "rating": "Not reported"
+          },
+          "iscr": {
+            "value": 14030.317179023508,
+            "rating": "Strong"
+          },
+          "operating_surplus_to_debt_pct": {
+            "value": null,
+            "rating": "Not reported"
+          },
+          "establishment_to_own_source_ratio": {
+            "value": 2.2684137684633345,
+            "rating": "Weak"
+          }
+        },
+        "pillar_ratings": {
+          "Self-reliance": "Weak",
+          "Operating position": "Strong",
+          "Debt capacity": "Strong",
+          "Staff-cost burden": "Weak"
+        },
+        "overall_rating": "Weak",
+        "trend": {
+          "latest_usable_year": "2023-24",
+          "three_year_reference_year": "2020-21",
+          "own_source_revenue_cagr_pct": 26.82029105162591,
+          "total_revenue_cagr_pct": 11.041998633252437
+        },
+        "footnote_flags": [
+          "FN2"
+        ],
+        "audit_status": "Unknown",
+        "source_note": "To be filled from portal Source lines"
+      },
+      "2016-17": "no data",
+      "2017-18": {
+        "indicators": {
+          "own_source_share_of_revenue_pct": {
+            "value": 20.66573870452919,
+            "rating": "Weak"
+          },
+          "own_source_pct_of_expenditure": {
+            "value": 20.334634125718843,
+            "rating": "Weak"
+          },
+          "operating_margin_pct": {
+            "value": 16.861734282393336,
+            "rating": "Strong"
+          },
+          "debt_to_own_source_revenue": {
+            "value": null,
+            "rating": "Not reported"
+          },
+          "iscr": {
+            "value": 7969.394166124484,
+            "rating": "Strong"
+          },
+          "operating_surplus_to_debt_pct": {
+            "value": null,
+            "rating": "Not reported"
+          },
+          "establishment_to_own_source_ratio": {
+            "value": 2.3765661403313754,
+            "rating": "Weak"
+          }
+        },
+        "pillar_ratings": {
+          "Self-reliance": "Weak",
+          "Operating position": "Strong",
+          "Debt capacity": "Strong",
+          "Staff-cost burden": "Weak"
+        },
+        "overall_rating": "Weak",
+        "trend": {
+          "latest_usable_year": "2023-24",
+          "three_year_reference_year": "2020-21",
+          "own_source_revenue_cagr_pct": 26.82029105162591,
+          "total_revenue_cagr_pct": 11.041998633252437
+        },
+        "footnote_flags": [
+          "FN2"
+        ],
+        "audit_status": "Unknown",
+        "source_note": "To be filled from portal Source lines"
+      },
+      "2018-19": {
+        "indicators": {
+          "own_source_share_of_revenue_pct": {
+            "value": 30.302924547761013,
+            "rating": "Weak"
+          },
+          "own_source_pct_of_expenditure": {
+            "value": 29.24627956206908,
+            "rating": "Weak"
+          },
+          "operating_margin_pct": {
+            "value": 17.27192963245096,
+            "rating": "Strong"
+          },
+          "debt_to_own_source_revenue": {
+            "value": null,
+            "rating": "Not reported"
+          },
+          "iscr": {
+            "value": 58.536466956900256,
+            "rating": "Strong"
+          },
+          "operating_surplus_to_debt_pct": {
+            "value": null,
+            "rating": "Not reported"
+          },
+          "establishment_to_own_source_ratio": {
+            "value": 1.503101556246409,
+            "rating": "Weak"
+          }
+        },
+        "pillar_ratings": {
+          "Self-reliance": "Weak",
+          "Operating position": "Strong",
+          "Debt capacity": "Strong",
+          "Staff-cost burden": "Weak"
+        },
+        "overall_rating": "Weak",
+        "trend": {
+          "latest_usable_year": "2023-24",
+          "three_year_reference_year": "2020-21",
+          "own_source_revenue_cagr_pct": 26.82029105162591,
+          "total_revenue_cagr_pct": 11.041998633252437
+        },
+        "footnote_flags": [],
+        "audit_status": "Unknown",
+        "source_note": "To be filled from portal Source lines"
+      },
+      "2019-20": {
+        "indicators": {
+          "own_source_share_of_revenue_pct": {
+            "value": 37.699396271001575,
+            "rating": "Watch"
+          },
+          "own_source_pct_of_expenditure": {
+            "value": 39.16831714002148,
+            "rating": "Watch"
+          },
+          "operating_margin_pct": {
+            "value": 22.32691369921869,
+            "rating": "Strong"
+          },
+          "debt_to_own_source_revenue": {
+            "value": null,
+            "rating": "Not reported"
+          },
+          "iscr": {
+            "value": 16.616176773251688,
+            "rating": "Strong"
+          },
+          "operating_surplus_to_debt_pct": {
+            "value": null,
+            "rating": "Not reported"
+          },
+          "establishment_to_own_source_ratio": {
+            "value": 1.1884648695829172,
+            "rating": "Weak"
+          }
+        },
+        "pillar_ratings": {
+          "Self-reliance": "Watch",
+          "Operating position": "Strong",
+          "Debt capacity": "Strong",
+          "Staff-cost burden": "Weak"
+        },
+        "overall_rating": "Watch",
+        "trend": {
+          "latest_usable_year": "2023-24",
+          "three_year_reference_year": "2020-21",
+          "own_source_revenue_cagr_pct": 26.82029105162591,
+          "total_revenue_cagr_pct": 11.041998633252437
+        },
+        "footnote_flags": [],
+        "audit_status": "Unknown",
+        "source_note": "To be filled from portal Source lines"
+      },
+      "2020-21": {
+        "indicators": {
+          "own_source_share_of_revenue_pct": {
+            "value": 21.311328918098766,
+            "rating": "Weak"
+          },
+          "own_source_pct_of_expenditure": {
+            "value": 18.81419843016389,
+            "rating": "Weak"
+          },
+          "operating_margin_pct": {
+            "value": 5.518946555565245,
+            "rating": "Watch"
+          },
+          "debt_to_own_source_revenue": {
+            "value": null,
+            "rating": "Not reported"
+          },
+          "iscr": {
+            "value": 2018.5175018219563,
+            "rating": "Strong"
+          },
+          "operating_surplus_to_debt_pct": {
+            "value": null,
+            "rating": "Not reported"
+          },
+          "establishment_to_own_source_ratio": {
+            "value": 2.1573985729277187,
+            "rating": "Weak"
+          }
+        },
+        "pillar_ratings": {
+          "Self-reliance": "Weak",
+          "Operating position": "Watch",
+          "Debt capacity": "Strong",
+          "Staff-cost burden": "Weak"
+        },
+        "overall_rating": "Weak",
+        "trend": {
+          "latest_usable_year": "2023-24",
+          "three_year_reference_year": "2020-21",
+          "own_source_revenue_cagr_pct": 26.82029105162591,
+          "total_revenue_cagr_pct": 11.041998633252437
+        },
+        "footnote_flags": [],
+        "audit_status": "Unknown",
+        "source_note": "To be filled from portal Source lines"
+      },
+      "2021-22": {
+        "indicators": {
+          "own_source_share_of_revenue_pct": {
+            "value": 45.78337671478856,
+            "rating": "Watch"
+          },
+          "own_source_pct_of_expenditure": {
+            "value": 56.39990504560721,
+            "rating": "Strong"
+          },
+          "operating_margin_pct": {
+            "value": 35.128838131817766,
+            "rating": "Strong"
+          },
+          "debt_to_own_source_revenue": {
+            "value": null,
+            "rating": "Not reported"
+          },
+          "iscr": {
+            "value": 1451.6988928159967,
+            "rating": "Strong"
+          },
+          "operating_surplus_to_debt_pct": {
+            "value": null,
+            "rating": "Not reported"
+          },
+          "establishment_to_own_source_ratio": {
+            "value": 0.6288337576493152,
+            "rating": "Watch"
+          }
+        },
+        "pillar_ratings": {
+          "Self-reliance": "Watch",
+          "Operating position": "Strong",
+          "Debt capacity": "Strong",
+          "Staff-cost burden": "Watch"
+        },
+        "overall_rating": "Strong",
+        "trend": {
+          "latest_usable_year": "2023-24",
+          "three_year_reference_year": "2020-21",
+          "own_source_revenue_cagr_pct": 26.82029105162591,
+          "total_revenue_cagr_pct": 11.041998633252437
+        },
+        "footnote_flags": [
+          "FN1",
+          "FN2",
+          "FN3:Octroi & Toll (47.01% of tax revenue)"
+        ],
+        "audit_status": "Unknown",
+        "source_note": "To be filled from portal Source lines"
+      },
+      "2022-23": {
+        "indicators": {
+          "own_source_share_of_revenue_pct": {
+            "value": 59.87400185914972,
+            "rating": "Strong"
+          },
+          "own_source_pct_of_expenditure": {
+            "value": 57.66472392781223,
+            "rating": "Strong"
+          },
+          "operating_margin_pct": {
+            "value": 11.574529221869247,
+            "rating": "Strong"
+          },
+          "debt_to_own_source_revenue": {
+            "value": null,
+            "rating": "Not reported"
+          },
+          "iscr": {
+            "value": 18.399891533532607,
+            "rating": "Strong"
+          },
+          "operating_surplus_to_debt_pct": {
+            "value": null,
+            "rating": "Not reported"
+          },
+          "establishment_to_own_source_ratio": {
+            "value": 0.4648440090610567,
+            "rating": "Strong"
+          }
+        },
+        "pillar_ratings": {
+          "Self-reliance": "Strong",
+          "Operating position": "Strong",
+          "Debt capacity": "Strong",
+          "Staff-cost burden": "Strong"
+        },
+        "overall_rating": "Strong",
+        "trend": {
+          "latest_usable_year": "2023-24",
+          "three_year_reference_year": "2020-21",
+          "own_source_revenue_cagr_pct": 26.82029105162591,
+          "total_revenue_cagr_pct": 11.041998633252437
+        },
+        "footnote_flags": [
+          "FN2",
+          "FN3:Octroi & Toll (70.68% of tax revenue)"
+        ],
+        "audit_status": "Unknown",
+        "source_note": "To be filled from portal Source lines"
+      },
+      "2023-24": {
+        "indicators": {
+          "own_source_share_of_revenue_pct": {
+            "value": 65.97436658371095,
+            "rating": "Strong"
+          },
+          "own_source_pct_of_expenditure": {
+            "value": 76.04502317965725,
+            "rating": "Strong"
+          },
+          "operating_margin_pct": {
+            "value": 30.975927801341996,
+            "rating": "Strong"
+          },
+          "debt_to_own_source_revenue": {
+            "value": 0.0,
+            "rating": "Strong"
+          },
+          "iscr": {
+            "value": 58.74569359748413,
+            "rating": "Strong"
+          },
+          "operating_surplus_to_debt_pct": {
+            "value": null,
+            "rating": "Not reported"
+          },
+          "establishment_to_own_source_ratio": {
+            "value": 0.5780928452866777,
+            "rating": "Watch"
+          }
+        },
+        "pillar_ratings": {
+          "Self-reliance": "Strong",
+          "Operating position": "Strong",
+          "Debt capacity": "Strong",
+          "Staff-cost burden": "Watch"
+        },
+        "overall_rating": "Strong",
+        "trend": {
+          "latest_usable_year": "2023-24",
+          "three_year_reference_year": "2020-21",
+          "own_source_revenue_cagr_pct": 26.82029105162591,
+          "total_revenue_cagr_pct": 11.041998633252437
+        },
+        "footnote_flags": [
+          "FN1",
+          "FN2",
+          "FN3:Octroi & Toll (51.43% of tax revenue)"
+        ],
+        "audit_status": "Unknown",
+        "source_note": "To be filled from portal Source lines"
+      }
+    },
+    "Berhampur": {
+      "2015-16": {
+        "indicators": {
+          "own_source_share_of_revenue_pct": {
+            "value": 34.13886196711286,
+            "rating": "Weak"
+          },
+          "own_source_pct_of_expenditure": {
+            "value": 36.62264146546353,
+            "rating": "Watch"
+          },
+          "operating_margin_pct": {
+            "value": 108.22682845586542,
+            "rating": "Strong"
+          },
+          "debt_to_own_source_revenue": {
+            "value": 0.4674802036273608,
+            "rating": "Strong"
+          },
+          "iscr": {
+            "value": 423.7618930767391,
+            "rating": "Strong"
+          },
+          "operating_surplus_to_debt_pct": {
+            "value": 678.1451617776629,
+            "rating": "Strong"
+          },
+          "establishment_to_own_source_ratio": {
+            "value": 2.1602351908020374,
+            "rating": "Weak"
+          }
+        },
+        "pillar_ratings": {
+          "Self-reliance": "Watch",
+          "Operating position": "Strong",
+          "Debt capacity": "Strong",
+          "Staff-cost burden": "Weak"
+        },
+        "overall_rating": "Watch",
+        "trend": {
+          "latest_usable_year": "2019-20",
+          "three_year_reference_year": "2016-17",
+          "own_source_revenue_cagr_pct": 13.139076432506647,
+          "total_revenue_cagr_pct": 15.37280099981848
+        },
+        "footnote_flags": [],
+        "audit_status": "Unknown",
+        "source_note": "To be filled from portal Source lines"
+      },
+      "2016-17": {
+        "indicators": {
+          "own_source_share_of_revenue_pct": {
+            "value": 31.79633078279832,
+            "rating": "Weak"
+          },
+          "own_source_pct_of_expenditure": {
+            "value": 21.72761020828116,
+            "rating": "Weak"
+          },
+          "operating_margin_pct": {
+            "value": 45.62206476062939,
+            "rating": "Strong"
+          },
+          "debt_to_own_source_revenue": {
+            "value": 3.417790192818363,
+            "rating": "Weak"
+          },
+          "iscr": {
+            "value": 6.591636033985001,
+            "rating": "Strong"
+          },
+          "operating_surplus_to_debt_pct": {
+            "value": 41.980975991404335,
+            "rating": "Watch"
+          },
+          "establishment_to_own_source_ratio": {
+            "value": 2.126631941162308,
+            "rating": "Weak"
+          }
+        },
+        "pillar_ratings": {
+          "Self-reliance": "Weak",
+          "Operating position": "Strong",
+          "Debt capacity": "Weak",
+          "Staff-cost burden": "Weak"
+        },
+        "overall_rating": "Weak",
+        "trend": {
+          "latest_usable_year": "2019-20",
+          "three_year_reference_year": "2016-17",
+          "own_source_revenue_cagr_pct": 13.139076432506647,
+          "total_revenue_cagr_pct": 15.37280099981848
+        },
+        "footnote_flags": [],
+        "audit_status": "Unknown",
+        "source_note": "To be filled from portal Source lines"
+      },
+      "2017-18": {
+        "indicators": {
+          "own_source_share_of_revenue_pct": {
+            "value": 31.52006151644052,
+            "rating": "Weak"
+          },
+          "own_source_pct_of_expenditure": {
+            "value": 12.178178978424336,
+            "rating": "Weak"
+          },
+          "operating_margin_pct": {
+            "value": -8.47391050925064,
+            "rating": "Weak"
+          },
+          "debt_to_own_source_revenue": {
+            "value": 3.1882427614601614,
+            "rating": "Weak"
+          },
+          "iscr": {
+            "value": -1.0214253498042625,
+            "rating": "Weak"
+          },
+          "operating_surplus_to_debt_pct": {
+            "value": -8.432288063268881,
+            "rating": "Weak"
+          },
+          "establishment_to_own_source_ratio": {
+            "value": 2.75740799147115,
+            "rating": "Weak"
+          }
+        },
+        "pillar_ratings": {
+          "Self-reliance": "Weak",
+          "Operating position": "Weak",
+          "Debt capacity": "Weak",
+          "Staff-cost burden": "Weak"
+        },
+        "overall_rating": "Weak",
+        "trend": {
+          "latest_usable_year": "2019-20",
+          "three_year_reference_year": "2016-17",
+          "own_source_revenue_cagr_pct": 13.139076432506647,
+          "total_revenue_cagr_pct": 15.37280099981848
+        },
+        "footnote_flags": [],
+        "audit_status": "Audited",
+        "source_note": "User-specified status"
+      },
+      "2018-19": {
+        "indicators": {
+          "own_source_share_of_revenue_pct": {
+            "value": 27.559080786399992,
+            "rating": "Weak"
+          },
+          "own_source_pct_of_expenditure": {
+            "value": 9.156206360263203,
+            "rating": "Weak"
+          },
+          "operating_margin_pct": {
+            "value": -102.63852976024491,
+            "rating": "Weak"
+          },
+          "debt_to_own_source_revenue": {
+            "value": 3.582915892053329,
+            "rating": "Weak"
+          },
+          "iscr": {
+            "value": -45.24136717801124,
+            "rating": "Weak"
+          },
+          "operating_surplus_to_debt_pct": {
+            "value": -103.94631102153247,
+            "rating": "Weak"
+          },
+          "establishment_to_own_source_ratio": {
+            "value": 3.880838473305998,
+            "rating": "Weak"
+          }
+        },
+        "pillar_ratings": {
+          "Self-reliance": "Weak",
+          "Operating position": "Weak",
+          "Debt capacity": "Weak",
+          "Staff-cost burden": "Weak"
+        },
+        "overall_rating": "Weak",
+        "trend": {
+          "latest_usable_year": "2019-20",
+          "three_year_reference_year": "2016-17",
+          "own_source_revenue_cagr_pct": 13.139076432506647,
+          "total_revenue_cagr_pct": 15.37280099981848
+        },
+        "footnote_flags": [],
+        "audit_status": "Audited",
+        "source_note": "User-specified status"
+      },
+      "2019-20": {
+        "indicators": {
+          "own_source_share_of_revenue_pct": {
+            "value": 31.570816254932595,
+            "rating": "Weak"
+          },
+          "own_source_pct_of_expenditure": {
+            "value": 16.59368041284218,
+            "rating": "Weak"
+          },
+          "operating_margin_pct": {
+            "value": 6.310525741453578,
+            "rating": "Watch"
+          },
+          "debt_to_own_source_revenue": {
+            "value": 2.5729068580290453,
+            "rating": "Weak"
+          },
+          "iscr": {
+            "value": 0.7888939120580147,
+            "rating": "Weak"
+          },
+          "operating_surplus_to_debt_pct": {
+            "value": 7.7688308812097375,
+            "rating": "Weak"
+          },
+          "establishment_to_own_source_ratio": {
+            "value": 2.440404766288863,
+            "rating": "Weak"
+          }
+        },
+        "pillar_ratings": {
+          "Self-reliance": "Weak",
+          "Operating position": "Watch",
+          "Debt capacity": "Weak",
+          "Staff-cost burden": "Weak"
+        },
+        "overall_rating": "Weak",
+        "trend": {
+          "latest_usable_year": "2019-20",
+          "three_year_reference_year": "2016-17",
+          "own_source_revenue_cagr_pct": 13.139076432506647,
+          "total_revenue_cagr_pct": 15.37280099981848
+        },
+        "footnote_flags": [
+          "FN2"
+        ],
+        "audit_status": "Audited",
+        "source_note": "User-specified status"
+      },
+      "2020-21": "no data",
+      "2021-22": "no data",
+      "2022-23": "no data",
+      "2023-24": "no data"
+    },
+    "Sambalpur": {
+      "2015-16": "no data",
+      "2016-17": "no data",
+      "2017-18": "no data",
+      "2018-19": "no data",
+      "2019-20": {
+        "indicators": {
+          "own_source_share_of_revenue_pct": {
+            "value": 22.077566190469334,
+            "rating": "Weak"
+          },
+          "own_source_pct_of_expenditure": {
+            "value": 16.443108285522605,
+            "rating": "Weak"
+          },
+          "operating_margin_pct": {
+            "value": -31.316391514944137,
+            "rating": "Weak"
+          },
+          "debt_to_own_source_revenue": {
+            "value": 1.521429101110901,
+            "rating": "Weak"
+          },
+          "iscr": {
+            "value": -32.19056998156783,
+            "rating": "Weak"
+          },
+          "operating_surplus_to_debt_pct": {
+            "value": -93.23281549716766,
+            "rating": "Weak"
+          },
+          "establishment_to_own_source_ratio": {
+            "value": 3.322973732075766,
+            "rating": "Weak"
+          }
+        },
+        "pillar_ratings": {
+          "Self-reliance": "Weak",
+          "Operating position": "Weak",
+          "Debt capacity": "Weak",
+          "Staff-cost burden": "Weak"
+        },
+        "overall_rating": "Weak",
+        "trend": {
+          "latest_usable_year": "2021-22",
+          "three_year_reference_year": "2019-20",
+          "own_source_revenue_cagr_pct": 37.614296538704515,
+          "total_revenue_cagr_pct": 17.138758712394363
+        },
+        "footnote_flags": [
+          "FN2",
+          "FN3:Others (95.84% of tax revenue)"
+        ],
+        "audit_status": "Unknown",
+        "source_note": "To be filled from portal Source lines"
+      },
+      "2020-21": {
+        "indicators": {
+          "own_source_share_of_revenue_pct": {
+            "value": 30.189757950835958,
+            "rating": "Weak"
+          },
+          "own_source_pct_of_expenditure": {
+            "value": 10.310152634115152,
+            "rating": "Weak"
+          },
+          "operating_margin_pct": {
+            "value": -33.60881672404299,
+            "rating": "Weak"
+          },
+          "debt_to_own_source_revenue": {
+            "value": 1.3948370453097314,
+            "rating": "Weak"
+          },
+          "iscr": {
+            "value": -17.27625941218472,
+            "rating": "Weak"
+          },
+          "operating_surplus_to_debt_pct": {
+            "value": -79.81235362667263,
+            "rating": "Weak"
+          },
+          "establishment_to_own_source_ratio": {
+            "value": 2.336527815794396,
+            "rating": "Weak"
+          }
+        },
+        "pillar_ratings": {
+          "Self-reliance": "Weak",
+          "Operating position": "Weak",
+          "Debt capacity": "Weak",
+          "Staff-cost burden": "Weak"
+        },
+        "overall_rating": "Weak",
+        "trend": {
+          "latest_usable_year": "2021-22",
+          "three_year_reference_year": "2019-20",
+          "own_source_revenue_cagr_pct": 37.614296538704515,
+          "total_revenue_cagr_pct": 17.138758712394363
+        },
+        "footnote_flags": [
+          "FN3:Others (100.00% of tax revenue)"
+        ],
+        "audit_status": "Unknown",
+        "source_note": "To be filled from portal Source lines"
+      },
+      "2021-22": {
+        "indicators": {
+          "own_source_share_of_revenue_pct": {
+            "value": 30.470323782275965,
+            "rating": "Weak"
+          },
+          "own_source_pct_of_expenditure": {
+            "value": 12.57557569184186,
+            "rating": "Weak"
+          },
+          "operating_margin_pct": {
+            "value": -31.34251072898719,
+            "rating": "Weak"
+          },
+          "debt_to_own_source_revenue": {
+            "value": 0.8361375089627,
+            "rating": "Watch"
+          },
+          "iscr": {
+            "value": -257.2198204129661,
+            "rating": "Weak"
+          },
+          "operating_surplus_to_debt_pct": {
+            "value": -123.02093056899692,
+            "rating": "Weak"
+          },
+          "establishment_to_own_source_ratio": {
+            "value": 2.5286021455043124,
+            "rating": "Weak"
+          }
+        },
+        "pillar_ratings": {
+          "Self-reliance": "Weak",
+          "Operating position": "Weak",
+          "Debt capacity": "Weak",
+          "Staff-cost burden": "Weak"
+        },
+        "overall_rating": "Weak",
+        "trend": {
+          "latest_usable_year": "2021-22",
+          "three_year_reference_year": "2019-20",
+          "own_source_revenue_cagr_pct": 37.614296538704515,
+          "total_revenue_cagr_pct": 17.138758712394363
+        },
+        "footnote_flags": [
+          "FN2"
+        ],
+        "audit_status": "Unknown",
+        "source_note": "To be filled from portal Source lines"
+      },
+      "2022-23": "no data",
+      "2023-24": "no data"
+    },
+    "Rourkela": {
+      "2015-16": {
+        "indicators": {
+          "own_source_share_of_revenue_pct": {
+            "value": 38.75620645356831,
+            "rating": "Watch"
+          },
+          "own_source_pct_of_expenditure": {
+            "value": 26.6458536929913,
+            "rating": "Weak"
+          },
+          "operating_margin_pct": {
+            "value": -13.549579824718094,
+            "rating": "Weak"
+          },
+          "debt_to_own_source_revenue": {
+            "value": null,
+            "rating": "Not reported"
+          },
+          "iscr": {
+            "value": -2821.365749362025,
+            "rating": "Weak"
+          },
+          "operating_surplus_to_debt_pct": {
+            "value": null,
+            "rating": "Not reported"
+          },
+          "establishment_to_own_source_ratio": {
+            "value": 2.0498716759300364,
+            "rating": "Weak"
+          }
+        },
+        "pillar_ratings": {
+          "Self-reliance": "Watch",
+          "Operating position": "Weak",
+          "Debt capacity": "Weak",
+          "Staff-cost burden": "Weak"
+        },
+        "overall_rating": "Weak",
+        "trend": {
+          "latest_usable_year": "2022-23",
+          "three_year_reference_year": "2019-20",
+          "own_source_revenue_cagr_pct": 10.63133073680671,
+          "total_revenue_cagr_pct": 20.09534622071736
+        },
+        "footnote_flags": [],
+        "audit_status": "Unknown",
+        "source_note": "To be filled from portal Source lines"
+      },
+      "2016-17": {
+        "indicators": {
+          "own_source_share_of_revenue_pct": {
+            "value": 43.14685624204717,
+            "rating": "Watch"
+          },
+          "own_source_pct_of_expenditure": {
+            "value": 25.669667940371195,
+            "rating": "Weak"
+          },
+          "operating_margin_pct": {
+            "value": 12.340967456599877,
+            "rating": "Strong"
+          },
+          "debt_to_own_source_revenue": {
+            "value": null,
+            "rating": "Not reported"
+          },
+          "iscr": {
+            "value": 3927.099133333333,
+            "rating": "Strong"
+          },
+          "operating_surplus_to_debt_pct": {
+            "value": null,
+            "rating": "Not reported"
+          },
+          "establishment_to_own_source_ratio": {
+            "value": 1.3884436737224264,
+            "rating": "Weak"
+          }
+        },
+        "pillar_ratings": {
+          "Self-reliance": "Watch",
+          "Operating position": "Strong",
+          "Debt capacity": "Strong",
+          "Staff-cost burden": "Weak"
+        },
+        "overall_rating": "Watch",
+        "trend": {
+          "latest_usable_year": "2022-23",
+          "three_year_reference_year": "2019-20",
+          "own_source_revenue_cagr_pct": 10.63133073680671,
+          "total_revenue_cagr_pct": 20.09534622071736
+        },
+        "footnote_flags": [],
+        "audit_status": "Unknown",
+        "source_note": "To be filled from portal Source lines"
+      },
+      "2017-18": {
+        "indicators": {
+          "own_source_share_of_revenue_pct": {
+            "value": 31.857603511698564,
+            "rating": "Weak"
+          },
+          "own_source_pct_of_expenditure": {
+            "value": 20.18633388642301,
+            "rating": "Weak"
+          },
+          "operating_margin_pct": {
+            "value": 18.191599010054222,
+            "rating": "Strong"
+          },
+          "debt_to_own_source_revenue": {
+            "value": null,
+            "rating": "Not reported"
+          },
+          "iscr": {
+            "value": 6780.708787924077,
+            "rating": "Strong"
+          },
+          "operating_surplus_to_debt_pct": {
+            "value": null,
+            "rating": "Not reported"
+          },
+          "establishment_to_own_source_ratio": {
+            "value": 1.4700140719672845,
+            "rating": "Weak"
+          }
+        },
+        "pillar_ratings": {
+          "Self-reliance": "Weak",
+          "Operating position": "Strong",
+          "Debt capacity": "Strong",
+          "Staff-cost burden": "Weak"
+        },
+        "overall_rating": "Weak",
+        "trend": {
+          "latest_usable_year": "2022-23",
+          "three_year_reference_year": "2019-20",
+          "own_source_revenue_cagr_pct": 10.63133073680671,
+          "total_revenue_cagr_pct": 20.09534622071736
+        },
+        "footnote_flags": [],
+        "audit_status": "Unknown",
+        "source_note": "To be filled from portal Source lines"
+      },
+      "2018-19": {
+        "indicators": {
+          "own_source_share_of_revenue_pct": {
+            "value": 34.38078779601747,
+            "rating": "Weak"
+          },
+          "own_source_pct_of_expenditure": {
+            "value": 27.19010522586829,
+            "rating": "Weak"
+          },
+          "operating_margin_pct": {
+            "value": 34.39357385843716,
+            "rating": "Strong"
+          },
+          "debt_to_own_source_revenue": {
+            "value": 0.1833068549481376,
+            "rating": "Strong"
+          },
+          "iscr": {
+            "value": 239.7201239370364,
+            "rating": "Strong"
+          },
+          "operating_surplus_to_debt_pct": {
+            "value": 545.7362169274147,
+            "rating": "Strong"
+          },
+          "establishment_to_own_source_ratio": {
+            "value": 0.9892917277346784,
+            "rating": "Watch"
+          }
+        },
+        "pillar_ratings": {
+          "Self-reliance": "Weak",
+          "Operating position": "Strong",
+          "Debt capacity": "Strong",
+          "Staff-cost burden": "Watch"
+        },
+        "overall_rating": "Watch",
+        "trend": {
+          "latest_usable_year": "2022-23",
+          "three_year_reference_year": "2019-20",
+          "own_source_revenue_cagr_pct": 10.63133073680671,
+          "total_revenue_cagr_pct": 20.09534622071736
+        },
+        "footnote_flags": [],
+        "audit_status": "Unknown",
+        "source_note": "To be filled from portal Source lines"
+      },
+      "2019-20": {
+        "indicators": {
+          "own_source_share_of_revenue_pct": {
+            "value": 29.861649478526104,
+            "rating": "Weak"
+          },
+          "own_source_pct_of_expenditure": {
+            "value": 19.543769112784084,
+            "rating": "Weak"
+          },
+          "operating_margin_pct": {
+            "value": 0.6447277552379547,
+            "rating": "Watch"
+          },
+          "debt_to_own_source_revenue": {
+            "value": 0.1635835049899922,
+            "rating": "Strong"
+          },
+          "iscr": {
+            "value": 2.28963913071747,
+            "rating": "Strong"
+          },
+          "operating_surplus_to_debt_pct": {
+            "value": 13.198454032009433,
+            "rating": "Weak"
+          },
+          "establishment_to_own_source_ratio": {
+            "value": 2.331582700570083,
+            "rating": "Weak"
+          }
+        },
+        "pillar_ratings": {
+          "Self-reliance": "Weak",
+          "Operating position": "Watch",
+          "Debt capacity": "Weak",
+          "Staff-cost burden": "Weak"
+        },
+        "overall_rating": "Weak",
+        "trend": {
+          "latest_usable_year": "2022-23",
+          "three_year_reference_year": "2019-20",
+          "own_source_revenue_cagr_pct": 10.63133073680671,
+          "total_revenue_cagr_pct": 20.09534622071736
+        },
+        "footnote_flags": [],
+        "audit_status": "Audited",
+        "source_note": "User-specified status"
+      },
+      "2020-21": {
+        "indicators": {
+          "own_source_share_of_revenue_pct": {
+            "value": 36.63574292804593,
+            "rating": "Weak"
+          },
+          "own_source_pct_of_expenditure": {
+            "value": 21.864365655866216,
+            "rating": "Weak"
+          },
+          "operating_margin_pct": {
+            "value": -12.454923323404874,
+            "rating": "Weak"
+          },
+          "debt_to_own_source_revenue": {
+            "value": 0.1332846752161172,
+            "rating": "Strong"
+          },
+          "iscr": {
+            "value": -17.244597171409293,
+            "rating": "Weak"
+          },
+          "operating_surplus_to_debt_pct": {
+            "value": -255.06791800833582,
+            "rating": "Weak"
+          },
+          "establishment_to_own_source_ratio": {
+            "value": 1.086079318812422,
+            "rating": "Weak"
+          }
+        },
+        "pillar_ratings": {
+          "Self-reliance": "Weak",
+          "Operating position": "Weak",
+          "Debt capacity": "Weak",
+          "Staff-cost burden": "Weak"
+        },
+        "overall_rating": "Weak",
+        "trend": {
+          "latest_usable_year": "2022-23",
+          "three_year_reference_year": "2019-20",
+          "own_source_revenue_cagr_pct": 10.63133073680671,
+          "total_revenue_cagr_pct": 20.09534622071736
+        },
+        "footnote_flags": [],
+        "audit_status": "Unaudited",
+        "source_note": "User-specified status"
+      },
+      "2021-22": {
+        "indicators": {
+          "own_source_share_of_revenue_pct": {
+            "value": 30.631876198767284,
+            "rating": "Weak"
+          },
+          "own_source_pct_of_expenditure": {
+            "value": 19.453870660514827,
+            "rating": "Weak"
+          },
+          "operating_margin_pct": {
+            "value": -7.874679763850187,
+            "rating": "Weak"
+          },
+          "debt_to_own_source_revenue": {
+            "value": 0.1755332918064213,
+            "rating": "Strong"
+          },
+          "iscr": {
+            "value": -14.851390373288185,
+            "rating": "Weak"
+          },
+          "operating_surplus_to_debt_pct": {
+            "value": -146.45351722257848,
+            "rating": "Weak"
+          },
+          "establishment_to_own_source_ratio": {
+            "value": 1.4511806774238314,
+            "rating": "Weak"
+          }
+        },
+        "pillar_ratings": {
+          "Self-reliance": "Weak",
+          "Operating position": "Weak",
+          "Debt capacity": "Weak",
+          "Staff-cost burden": "Weak"
+        },
+        "overall_rating": "Weak",
+        "trend": {
+          "latest_usable_year": "2022-23",
+          "three_year_reference_year": "2019-20",
+          "own_source_revenue_cagr_pct": 10.63133073680671,
+          "total_revenue_cagr_pct": 20.09534622071736
+        },
+        "footnote_flags": [],
+        "audit_status": "Audited",
+        "source_note": "User-specified status"
+      },
+      "2022-23": {
+        "indicators": {
+          "own_source_share_of_revenue_pct": {
+            "value": 21.81749904805695,
+            "rating": "Weak"
+          },
+          "own_source_pct_of_expenditure": {
+            "value": 14.87422630900343,
+            "rating": "Weak"
+          },
+          "operating_margin_pct": {
+            "value": -4.141155788645935,
+            "rating": "Weak"
+          },
+          "debt_to_own_source_revenue": {
+            "value": 0.1970929836883667,
+            "rating": "Strong"
+          },
+          "iscr": {
+            "value": -1237.313090529554,
+            "rating": "Weak"
+          },
+          "operating_surplus_to_debt_pct": {
+            "value": -96.3042468099391,
+            "rating": "Weak"
+          },
+          "establishment_to_own_source_ratio": {
+            "value": 1.7503882588586321,
+            "rating": "Weak"
+          }
+        },
+        "pillar_ratings": {
+          "Self-reliance": "Weak",
+          "Operating position": "Weak",
+          "Debt capacity": "Weak",
+          "Staff-cost burden": "Weak"
+        },
+        "overall_rating": "Weak",
+        "trend": {
+          "latest_usable_year": "2022-23",
+          "three_year_reference_year": "2019-20",
+          "own_source_revenue_cagr_pct": 10.63133073680671,
+          "total_revenue_cagr_pct": 20.09534622071736
+        },
+        "footnote_flags": [
+          "FN2"
+        ],
+        "audit_status": "Unknown",
+        "source_note": "To be filled from portal Source lines"
+      },
+      "2023-24": "no data"
+    }
+  }
+}

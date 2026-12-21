@@ -1,0 +1,51 @@
+{
+  "thresholds": {
+    "a": {
+      "strong_min": 52,
+      "watch_min": 37,
+      "weak_below": 37,
+      "source_or_basis": "own_source_share_of_revenue_pct; workbook portal-basis own-source revenue / total revenue. National 166-corporation range, ULG <500,000 typical share, and illustrative bands as specified."
+    },
+    "b": {
+      "strong_min": 50,
+      "watch_min": 30,
+      "weak_below": 30,
+      "source_or_basis": "own_source_pct_of_expenditure; workbook portal-basis own-source revenue / total expenditure."
+    },
+    "c": {
+      "strong_min": 10,
+      "watch_min": 0,
+      "weak_below": 0,
+      "source_or_basis": "operating_margin_pct; portal-basis operating revenue surplus / total revenue, illustrative bands."
+    },
+    "d": {
+      "strong_max": 0.5,
+      "watch_max": 1.0,
+      "weak_above": 1.0,
+      "source_or_basis": "debt_to_own_source_revenue; total debt / own-source revenue, illustrative bands."
+    },
+    "e": {
+      "strong_min": 2,
+      "watch_min": 1,
+      "weak_below": 1,
+      "source_or_basis": "iscr; portal-basis operating revenue surplus / Interest & Finance Charges; not applicable if interest is zero or missing."
+    },
+    "f": {
+      "strong_min": 100,
+      "watch_min": 25,
+      "weak_below": 25,
+      "source_or_basis": "operating_surplus_to_debt_pct; portal-basis operating revenue surplus / total debt, illustrative bands."
+    },
+    "g": {
+      "strong_max": 0.5,
+      "watch_max": 1.0,
+      "weak_above": 1.0,
+      "source_or_basis": "establishment_to_own_source_ratio; Establishment Expenses / own-source revenue, illustrative bands."
+    }
+  },
+  "ratings": {
+    "Strong": "Strong",
+    "Watch": "Watch",
+    "Weak": "Weak"
+  }
+}

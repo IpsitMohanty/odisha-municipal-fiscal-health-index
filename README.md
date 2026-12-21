@@ -10,7 +10,7 @@ CityFinance.in already publishes each city's accounts and a set of ratios. This 
 
 Figures are used as the portal publishes them, and were checked against the portal's own numbers (60 of 60 comparisons matched). The sample is small, 33 usable city-years, and where a city has no data the page says "no data" and nothing is filled in. Only the own-revenue cut-offs come from published studies (NIPFP and Janaagraha). The rest are set by the author, so the ratings organise the numbers and are not a verdict on any city.
 
-The five corporations are the largest and best-documented urban bodies in the state. Smaller municipalities and NACs publish less data and would need their own cut-offs, so this pilot makes no claim about them.
+The pilot covers the five municipal corporations only.
 
 ## The simulator
 

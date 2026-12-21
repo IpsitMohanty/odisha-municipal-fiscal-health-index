@@ -1,6 +1,6 @@
-# Odisha Municipal Fiscal Health Index
+﻿# Odisha Municipal Fiscal Health Index
 
-**Live page:** https://YOUR-USERNAME.github.io/odisha-municipal-fiscal-health-index/
+**Live page:** https://ipsitmohanty.github.io/odisha-municipal-fiscal-health-index/
 
 A small pilot to see how healthy the finances of Odisha's city governments look when you line them up side by side, using only the figures the cities themselves have published.
 
@@ -66,3 +66,4 @@ The raw portal spreadsheets are not in this repo. To redo the earliest steps, do
 All figures come from the CityFinance.in portal (the downloaded statements, checked against the portal's own dashboard numbers). This repo only holds ratios and indicators worked out from them.
 
 Built by Ipsit Mohanty, Bhubaneswar.
+

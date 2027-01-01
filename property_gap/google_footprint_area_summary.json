@@ -1,0 +1,176 @@
+{
+  "source_file": "google_open_buildings.geojson",
+  "feature_count": 1085,
+  "measurement_crs": "EPSG:32645",
+  "transform": "DuckDB spatial ST_Transform(..., always_xy := true)",
+  "area_unit": "square metres",
+  "area_sq_m": {
+    "minimum": 5.539565469223383,
+    "median": 78.32095011730071,
+    "maximum": 1259.3841107959884
+  },
+  "review_cutoffs": {
+    "area_under_sq_m": 20.0,
+    "confidence_below": 0.7,
+    "unusually_large_area_at_least_sq_m": 1000.0,
+    "overlap_fraction_of_smaller_polygon_strictly_over": 0.2
+  },
+  "flagged_feature_counts": {
+    "area_under_20_sq_m": 132,
+    "confidence_below_0.70": 190,
+    "overlap_over_20_percent_of_smaller": 8,
+    "area_at_least_1000_sq_m": 1
+  },
+  "flagged_feature_count": 255,
+  "overlap_pair_count": 4,
+  "overlap_flagged_feature_count": 8,
+  "ten_smallest": [
+    {
+      "google_id": "GOBV3-000805",
+      "area_sq_m": 5.539565469223383,
+      "longitude": 85.82339951,
+      "latitude": 20.29299159,
+      "confidence": 0.6949
+    },
+    {
+      "google_id": "GOBV3-000266",
+      "area_sq_m": 6.049944306525051,
+      "longitude": 85.82586228,
+      "latitude": 20.29339624,
+      "confidence": 0.7125
+    },
+    {
+      "google_id": "GOBV3-000425",
+      "area_sq_m": 6.921448466961868,
+      "longitude": 85.82327051,
+      "latitude": 20.29295911,
+      "confidence": 0.6513
+    },
+    {
+      "google_id": "GOBV3-000749",
+      "area_sq_m": 7.868017803045613,
+      "longitude": 85.82744239,
+      "latitude": 20.29457824,
+      "confidence": 0.6953
+    },
+    {
+      "google_id": "GOBV3-000256",
+      "area_sq_m": 7.982605638656544,
+      "longitude": 85.82251455,
+      "latitude": 20.29504792,
+      "confidence": 0.6983
+    },
+    {
+      "google_id": "GOBV3-000821",
+      "area_sq_m": 8.144757500745897,
+      "longitude": 85.82517747,
+      "latitude": 20.2934196,
+      "confidence": 0.6988
+    },
+    {
+      "google_id": "GOBV3-000709",
+      "area_sq_m": 8.144757505903993,
+      "longitude": 85.82518213,
+      "latitude": 20.29343771,
+      "confidence": 0.7394
+    },
+    {
+      "google_id": "GOBV3-000695",
+      "area_sq_m": 8.708189634323357,
+      "longitude": 85.8238185,
+      "latitude": 20.29402588,
+      "confidence": 0.7033
+    },
+    {
+      "google_id": "GOBV3-000992",
+      "area_sq_m": 8.805200381644672,
+      "longitude": 85.82590385,
+      "latitude": 20.29336174,
+      "confidence": 0.7234
+    },
+    {
+      "google_id": "GOBV3-000002",
+      "area_sq_m": 9.063004935800665,
+      "longitude": 85.82576148,
+      "latitude": 20.29469575,
+      "confidence": 0.7394
+    }
+  ],
+  "ten_largest": [
+    {
+      "google_id": "GOBV3-000014",
+      "area_sq_m": 1259.3841107959884,
+      "longitude": 85.82711759,
+      "latitude": 20.29527988,
+      "confidence": 0.8836
+    },
+    {
+      "google_id": "GOBV3-000140",
+      "area_sq_m": 888.1265316316644,
+      "longitude": 85.82349183,
+      "latitude": 20.29269717,
+      "confidence": 0.7915
+    },
+    {
+      "google_id": "GOBV3-000610",
+      "area_sq_m": 831.2593511402407,
+      "longitude": 85.825723,
+      "latitude": 20.29431571,
+      "confidence": 0.9609
+    },
+    {
+      "google_id": "GOBV3-000521",
+      "area_sq_m": 829.1076750392879,
+      "longitude": 85.82581514,
+      "latitude": 20.29398132,
+      "confidence": 0.8671
+    },
+    {
+      "google_id": "GOBV3-000215",
+      "area_sq_m": 711.0016555083815,
+      "longitude": 85.82456841,
+      "latitude": 20.29388371,
+      "confidence": 0.8266
+    },
+    {
+      "google_id": "GOBV3-000185",
+      "area_sq_m": 671.2244592503571,
+      "longitude": 85.82627051,
+      "latitude": 20.29689632,
+      "confidence": 0.9353
+    },
+    {
+      "google_id": "GOBV3-001013",
+      "area_sq_m": 626.8663430646125,
+      "longitude": 85.82313815,
+      "latitude": 20.29619654,
+      "confidence": 0.8692
+    },
+    {
+      "google_id": "GOBV3-000245",
+      "area_sq_m": 603.751116336384,
+      "longitude": 85.82102147,
+      "latitude": 20.29697273,
+      "confidence": 0.9261
+    },
+    {
+      "google_id": "GOBV3-001073",
+      "area_sq_m": 577.7807409074112,
+      "longitude": 85.8250185,
+      "latitude": 20.29649739,
+      "confidence": 0.8876
+    },
+    {
+      "google_id": "GOBV3-000598",
+      "area_sq_m": 549.2105890562598,
+      "longitude": 85.82743164,
+      "latitude": 20.29357803,
+      "confidence": 0.7857
+    }
+  ],
+  "outputs": {
+    "all_feature_metrics": "google_footprint_metrics.csv",
+    "overlapping_pairs": "google_overlap_pairs.csv",
+    "review_map_layer": "google_footprint_review.geojson"
+  }
+}

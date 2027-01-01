@@ -10,3 +10,4 @@ __pycache__/
 Thumbs.db
 desktop.ini
 ~$*
+property_gap/seed_runs/seed_*/

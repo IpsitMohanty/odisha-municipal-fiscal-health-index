@@ -1,0 +1,42 @@
+{
+  "inputs_read": [
+    "google_open_buildings.geojson",
+    "synthetic_holding_register.csv"
+  ],
+  "eligible_footprint_count": 953,
+  "holding_count": 877,
+  "candidate_pair_count": 3035,
+  "matched_building_count": 877,
+  "matched_holding_count": 877,
+  "unmatched_building_count": 76,
+  "unmatched_holding_count": 0,
+  "match_methods": {
+    "inside": 511,
+    "nearest within 10 m": 366
+  },
+  "ambiguous_match_count": 260,
+  "gap_flag_counts": {
+    "no matching holding": 76,
+    "possible under-declaration": 137
+  },
+  "source_flags": {
+    "confidence_below_0_70_count": 119,
+    "overlap_pair_count": 1,
+    "overlap_flagged_building_count": 2,
+    "large_size_cutoff_sq_m": 1000.0,
+    "large_size_flagged_building_count": 1
+  },
+  "matching_rule": "Global linear-sum assignment: maximize the number of candidate matches, then maximize point-inside matches, then minimize total distance. Candidate pairs are inside a polygon or within the 10 m radius.",
+  "ambiguous_rule": "A match is ambiguous if another candidate for the same holding or the same building has the same inside-versus-near category and distance no more than 1 m greater than the assigned candidate. Ambiguity is separate from gap flags.",
+  "configuration": {
+    "metric_crs": "EPSG:32645",
+    "minimum_footprint_area_sq_m": 20.0,
+    "maximum_match_distance_m": 10.0,
+    "under_declaration_threshold": 0.1,
+    "ambiguity_margin_m": 1.0
+  },
+  "outputs": {
+    "matches_and_building_flags": "synthetic_building_matches.csv",
+    "unmatched_holdings": "synthetic_unmatched_holdings.csv"
+  }
+}

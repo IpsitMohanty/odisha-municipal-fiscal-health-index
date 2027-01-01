@@ -1,0 +1,25 @@
+{
+  "dataset": "Google Open Buildings V3",
+  "dataset_url": "https://sites.research.google/gr/open-buildings/",
+  "dataset_release_date": "2023-05-30",
+  "retrieved_utc": "2026-12-31T12:41:47.518229+00:00",
+  "shard_url": "https://storage.googleapis.com/open-buildings-data/v3/polygons_s2_level_6_gzip_no_header/3a19_buildings.csv.gz",
+  "s2_level": 6,
+  "s2_shard_token": "3a19",
+  "shard_last_modified": "Fri, 23 Jun 2023 09:39:59 GMT",
+  "bbox_south_west_north_east": "20.292,85.82,20.298,85.828",
+  "selection_method": "Included source polygons whose published centroid latitude and longitude fall within the study-area bounding box; source polygons are not clipped to the box.",
+  "feature_count": 1085,
+  "confidence_distribution": {
+    "0.75-1.00": 674,
+    "0.70-<0.75": 221,
+    "0.65-<0.70": 190
+  },
+  "confidence_min": 0.6507,
+  "confidence_max": 0.9609,
+  "confidence_mean": 0.7764977880184332,
+  "license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "attribution": "Google Open Buildings V3, Google Research, CC BY 4.0",
+  "osm_data_modified": false
+}

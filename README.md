@@ -30,7 +30,11 @@ index/       indicators, ratings, cut-offs, sensitivity check, scorecard data, s
 profiles/    charts and short notes for each city
 src/         rate_index.py, which rebuilds the ratings from the indicator file
 data_clean/  indicator definitions and the audit-status list
+property_gap/ synthetic footprint review and field-verification demonstration
 ```
+
+See the [property-gap module README](property_gap/README.md) for its methods,
+synthetic-only outputs, attribution, and reproduction steps.
 
 ## Running it
 

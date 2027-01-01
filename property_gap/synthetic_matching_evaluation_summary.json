@@ -1,0 +1,268 @@
+{
+  "label": "SYNTHETIC DATA ONLY; SENSITIVITY IS NOT TUNED PERFORMANCE",
+  "baseline_settings": {
+    "metric_crs": "EPSG:32645",
+    "minimum_footprint_area_sq_m": 20.0,
+    "maximum_match_distance_m": 10.0,
+    "under_declaration_threshold": 0.1,
+    "ambiguity_margin_m": 1.0
+  },
+  "baseline": {
+    "holdings_matched": 877,
+    "correct_building_matches": 755,
+    "match_accuracy": 0.8608893956670467,
+    "correct_match_by_method_and_ambiguity": {
+      "inside_not_ambiguous": {
+        "holdings": 440,
+        "correct": 396,
+        "share": 0.9
+      },
+      "nearby_not_ambiguous": {
+        "holdings": 177,
+        "correct": 167,
+        "share": 0.943502824858757
+      },
+      "nearby_ambiguous": {
+        "holdings": 189,
+        "correct": 138,
+        "share": 0.7301587301587301
+      },
+      "inside_ambiguous": {
+        "holdings": 71,
+        "correct": 54,
+        "share": 0.7605633802816901
+      }
+    },
+    "ambiguous_building_count": 260,
+    "non_ambiguous_building_count": 693,
+    "gap_flags": {
+      "no_matching_holding": {
+        "all_eligible": {
+          "cases": 953,
+          "tp": 55,
+          "fp": 21,
+          "fn": 21,
+          "precision": 0.7236842105263158,
+          "recall": 0.7236842105263158
+        },
+        "non_ambiguous": {
+          "cases": 693,
+          "tp": 55,
+          "fp": 21,
+          "fn": 10,
+          "precision": 0.7236842105263158,
+          "recall": 0.8461538461538461
+        }
+      },
+      "possible_under_declaration": {
+        "all_eligible": {
+          "cases": 953,
+          "tp": 81,
+          "fp": 56,
+          "fn": 14,
+          "precision": 0.5912408759124088,
+          "recall": 0.8526315789473684
+        },
+        "non_ambiguous": {
+          "cases": 693,
+          "tp": 57,
+          "fp": 23,
+          "fn": 8,
+          "precision": 0.7125,
+          "recall": 0.8769230769230769
+        }
+      }
+    },
+    "under_declaration_false_positives_caused_by_wrong_matches": 56,
+    "distance_check_m": {
+      "over_5m": 40,
+      "over_8m": 9,
+      "maximum": 9.942507711272683,
+      "p95": 4.701052126997318
+    },
+    "baseline_pairs_reproduced_at_10m": true
+  },
+  "sensitivity": {
+    "by_distance": [
+      {
+        "radius_m": 5.0,
+        "matched_holdings": 854,
+        "ambiguous_matches": 244,
+        "cases": 953,
+        "tp": 58,
+        "fp": 41,
+        "fn": 18,
+        "precision": 0.5858585858585859,
+        "recall": 0.7631578947368421
+      },
+      {
+        "radius_m": 8.0,
+        "matched_holdings": 876,
+        "ambiguous_matches": 258,
+        "cases": 953,
+        "tp": 56,
+        "fp": 21,
+        "fn": 20,
+        "precision": 0.7272727272727273,
+        "recall": 0.7368421052631579
+      },
+      {
+        "radius_m": 10.0,
+        "matched_holdings": 877,
+        "ambiguous_matches": 260,
+        "cases": 953,
+        "tp": 55,
+        "fp": 21,
+        "fn": 21,
+        "precision": 0.7236842105263158,
+        "recall": 0.7236842105263158
+      }
+    ],
+    "by_distance_and_under_declaration_threshold": [
+      {
+        "radius_m": 5.0,
+        "under_declaration_threshold": 0.05,
+        "matched_holdings": 854,
+        "ambiguous_matches": 244,
+        "cases": 953,
+        "tp": 84,
+        "fp": 51,
+        "fn": 11,
+        "precision": 0.6222222222222222,
+        "recall": 0.8842105263157894
+      },
+      {
+        "radius_m": 5.0,
+        "under_declaration_threshold": 0.1,
+        "matched_holdings": 854,
+        "ambiguous_matches": 244,
+        "cases": 953,
+        "tp": 84,
+        "fp": 48,
+        "fn": 11,
+        "precision": 0.6363636363636364,
+        "recall": 0.8842105263157894
+      },
+      {
+        "radius_m": 5.0,
+        "under_declaration_threshold": 0.15,
+        "matched_holdings": 854,
+        "ambiguous_matches": 244,
+        "cases": 953,
+        "tp": 76,
+        "fp": 43,
+        "fn": 19,
+        "precision": 0.6386554621848739,
+        "recall": 0.8
+      },
+      {
+        "radius_m": 5.0,
+        "under_declaration_threshold": 0.2,
+        "matched_holdings": 854,
+        "ambiguous_matches": 244,
+        "cases": 953,
+        "tp": 68,
+        "fp": 40,
+        "fn": 27,
+        "precision": 0.6296296296296297,
+        "recall": 0.7157894736842105
+      },
+      {
+        "radius_m": 8.0,
+        "under_declaration_threshold": 0.05,
+        "matched_holdings": 876,
+        "ambiguous_matches": 258,
+        "cases": 953,
+        "tp": 82,
+        "fp": 55,
+        "fn": 13,
+        "precision": 0.5985401459854015,
+        "recall": 0.8631578947368421
+      },
+      {
+        "radius_m": 8.0,
+        "under_declaration_threshold": 0.1,
+        "matched_holdings": 876,
+        "ambiguous_matches": 258,
+        "cases": 953,
+        "tp": 82,
+        "fp": 52,
+        "fn": 13,
+        "precision": 0.6119402985074627,
+        "recall": 0.8631578947368421
+      },
+      {
+        "radius_m": 8.0,
+        "under_declaration_threshold": 0.15,
+        "matched_holdings": 876,
+        "ambiguous_matches": 258,
+        "cases": 953,
+        "tp": 74,
+        "fp": 47,
+        "fn": 21,
+        "precision": 0.6115702479338843,
+        "recall": 0.7789473684210526
+      },
+      {
+        "radius_m": 8.0,
+        "under_declaration_threshold": 0.2,
+        "matched_holdings": 876,
+        "ambiguous_matches": 258,
+        "cases": 953,
+        "tp": 67,
+        "fp": 41,
+        "fn": 28,
+        "precision": 0.6203703703703703,
+        "recall": 0.7052631578947368
+      },
+      {
+        "radius_m": 10.0,
+        "under_declaration_threshold": 0.05,
+        "matched_holdings": 877,
+        "ambiguous_matches": 260,
+        "cases": 953,
+        "tp": 81,
+        "fp": 59,
+        "fn": 14,
+        "precision": 0.5785714285714286,
+        "recall": 0.8526315789473684
+      },
+      {
+        "radius_m": 10.0,
+        "under_declaration_threshold": 0.1,
+        "matched_holdings": 877,
+        "ambiguous_matches": 260,
+        "cases": 953,
+        "tp": 81,
+        "fp": 56,
+        "fn": 14,
+        "precision": 0.5912408759124088,
+        "recall": 0.8526315789473684
+      },
+      {
+        "radius_m": 10.0,
+        "under_declaration_threshold": 0.15,
+        "matched_holdings": 877,
+        "ambiguous_matches": 260,
+        "cases": 953,
+        "tp": 73,
+        "fp": 51,
+        "fn": 22,
+        "precision": 0.5887096774193549,
+        "recall": 0.7684210526315789
+      },
+      {
+        "radius_m": 10.0,
+        "under_declaration_threshold": 0.2,
+        "matched_holdings": 877,
+        "ambiguous_matches": 260,
+        "cases": 953,
+        "tp": 66,
+        "fp": 44,
+        "fn": 29,
+        "precision": 0.6,
+        "recall": 0.6947368421052632
+      }
+    ]
+  }
+}

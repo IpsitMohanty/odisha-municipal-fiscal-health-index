@@ -1,0 +1,37 @@
+{
+  "source": "OpenStreetMap via Overpass API",
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "query": "[out:json][timeout:90];way[\"building\"](20.2920,85.8200,20.2980,85.8280);out body geom;",
+  "bbox_south_west_north_east": "20.2920,85.8200,20.2980,85.8280",
+  "retrieved_utc": "2026-12-31T12:26:57Z",
+  "source_snapshot_utc": "2026-12-31T12:25:06Z",
+  "footprint_count": 421,
+  "element_count": 421,
+  "note": "OSM building ways with building tag, returned with full geometry; not legal parcel/holding boundaries.",
+  "study_area_label": "Small Bhubaneswar study area; not an administrative ward boundary.",
+  "attribution": "© OpenStreetMap contributors",
+  "license": "Open Database License (ODbL) 1.0",
+  "license_url": "https://opendatacommons.org/licenses/odbl/1-0/",
+  "attribution_url": "https://www.openstreetmap.org/copyright",
+  "relation_check": {
+    "query": "Building-tagged, type=building, or building-tagged multipolygon relations in the same bbox",
+    "snapshot_utc": "2026-12-31T12:27:03Z",
+    "relation_count": 0,
+    "result": "No matching relations returned."
+  },
+  "geometry_validation": {
+    "feature_count": 421,
+    "closed_polygon_rings": 421,
+    "unclosed_ways": 0,
+    "invalid_closed_or_short_geometries": 0,
+    "exact_duplicate_geometry_groups": 0,
+    "buildings_crossing_bbox_edge": 39,
+    "method": "Checked ring closure, at least three distinct vertices, non-zero shoelace area, finite coordinates, and non-adjacent segment self-intersections; exact duplicates compared after normalizing ring orientation and start vertex."
+  },
+  "satellite_imagery": {
+    "provider": "Esri World Imagery tile service",
+    "attribution": "Tiles © Esri — Source: Esri, Maxar, Earthstar Geographics, and the GIS User Community",
+    "terms_url": "https://www.esri.com/en-us/legal/terms/master-agreement",
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}"
+  }
+}

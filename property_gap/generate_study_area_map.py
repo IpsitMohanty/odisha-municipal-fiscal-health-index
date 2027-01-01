@@ -251,9 +251,10 @@ def main():
             else "Bhubaneswar study area — Google primary, OSM comparison"
         )
         panel = (
-            f"""<aside id="infoPanel"><p class="warning" role="alert">{PUBLIC_WARNING}</p>
+            f"""<aside id="infoPanel"><div class="demo-label">Demo · synthetic tax records · not findings about real properties</div>
 <details id="infoDetails" open><summary>About this demonstration and results</summary>
-<div class="infoBody"><p>This study area is a small bounding box, not a ward. Google Open Buildings V3 is the primary footprint layer; OSM is available for comparison.</p>
+<div class="infoBody"><p class="full-warning">{PUBLIC_WARNING}</p>
+<p>This study area is a small bounding box, not a ward. Google Open Buildings V3 is the primary footprint layer; OSM is available for comparison.</p>
 <table class="results"><thead><tr><th>Measure</th><th>Original</th><th>Range across six seeds</th></tr></thead><tbody>
 <tr><td>Correct building match</td><td>86.1%</td><td>86.1–89.1%</td></tr>
 <tr><td>No-holding precision / recall</td><td>72.4% / 72.4%</td><td>72.4–86.8% / 72.4–86.8%</td></tr>
@@ -288,16 +289,16 @@ html,body,#map{{height:100%;margin:0}}body{{font:14px/1.45 system-ui,Arial,sans-
 #note{{position:absolute;z-index:1000;top:10px;left:55px;max-width:440px;background:#fff;padding:9px 12px;border:1px solid #555;border-radius:4px;box-shadow:0 1px 5px #666}}
 #note strong{{display:block}}
 #infoPanel{{position:absolute;z-index:1000;top:10px;left:55px;width:min(470px,calc(100vw - 70px));max-height:70vh;overflow:auto}}
-#infoPanel .warning{{margin:0 0 6px;padding:12px;background:#fff0d6;border:2px solid #9b1c1c;border-left-width:8px;border-radius:6px;color:#681111;font-size:1rem;font-weight:800;box-shadow:0 1px 5px #555}}
+#infoPanel .demo-label{{margin:0 0 6px;padding:5px 8px;background:rgba(24,28,32,.82);border-radius:4px;color:#fff;font-size:.76rem;line-height:1.35}}
 #infoPanel details{{background:#fff;border:1px solid #555;border-radius:6px;box-shadow:0 1px 5px #666}}
 #infoPanel summary{{cursor:pointer;padding:9px 12px;font-weight:700}}
-.infoBody{{padding:0 12px 12px}}.infoBody p{{margin:.5em 0}}
+.infoBody{{padding:0 12px 12px}}.infoBody p{{margin:.5em 0}}.infoBody .full-warning{{font-weight:700}}
 .results{{border-collapse:collapse;width:100%;font-size:.84rem}}.results th,.results td{{padding:5px;text-align:left;border-bottom:1px solid #ccc}}
 #legend{{position:absolute;z-index:1000;bottom:32px;left:10px;display:grid;gap:4px;max-width:calc(100vw - 110px);padding:8px 10px;background:#fff;border:1px solid #555;border-radius:5px;box-shadow:0 1px 5px #666;font-size:12px}}
 .swatch{{display:inline-block;width:13px;height:13px;margin-right:6px;vertical-align:-2px;border:2px solid}}
 .tier1{{background:#00e676;border-color:#00b85f}}.tier2{{background:#ff9800;border-color:#df7600}}.study{{background:transparent;border-color:#d3b000;border-style:dashed}}
 .leaflet-control-attribution{{max-width:calc(100vw - 20px);white-space:normal}}
-@media(max-width:640px){{#infoPanel{{top:8px;left:48px;right:8px;width:auto;max-height:62vh}}#infoPanel .warning{{font-size:.88rem;padding:9px}}#legend{{bottom:34px;left:8px;font-size:11px;max-width:calc(100vw - 100px)}}.leaflet-control-attribution{{font-size:9px;line-height:1.2}}}}
+@media(max-width:640px){{#infoPanel{{top:8px;left:48px;right:8px;width:auto;max-height:62vh}}#infoPanel .demo-label{{margin-right:50px;font-size:.64rem;line-height:1.2;padding:4px 5px}}#legend{{bottom:34px;left:8px;font-size:11px;max-width:calc(100vw - 100px)}}.leaflet-control-attribution{{font-size:9px;line-height:1.2}}}}
 </style></head>
 <body>{panel}<div id="map"></div>
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>

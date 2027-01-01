@@ -22,20 +22,29 @@ Pick a city, a base year, a target share of total revenue that the city raises i
 
 The extra revenue is worked out as (target × total revenue − own revenue) ÷ (1 − target), with grants and transfers held fixed. It is arithmetic, not a forecast. For example, Rourkela in 2022-23 would need about Rs 68 crore more to reach 52%, which is about 31% growth a year for five years, against about 11% a year in its own history.
 
+## Property-gap demo: which buildings would you check first?
+
+The scorecard shows how much a city raises itself. This demo explores
+one practical follow-up: comparing building footprints with tax records
+to decide what to check in the field.
+
+It uses a small part of Bhubaneswar and made-up tax records. It says
+nothing about any real property or why a city got its rating. On the
+synthetic data, 86–89% of holdings were matched to the right building.
+
+[Open the interactive map](https://ipsitmohanty.github.io/odisha-municipal-fiscal-health-index/property-gap.html)
+· [How it works and how to run it](property_gap/README.md)
+
 ## What is in here
 
 ```
-docs/        the live page (index.html)
+docs/        the live pages (index.html, property-gap.html)
 index/       indicators, ratings, cut-offs, sensitivity check, scorecard data, simulator
 profiles/    charts and short notes for each city
 src/         rate_index.py, which rebuilds the ratings from the indicator file
 data_clean/  indicator definitions and the audit-status list
 property_gap/ synthetic footprint review and field-verification demonstration
 ```
-
-See the [property-gap module README](property_gap/README.md) for its methods,
-synthetic-only outputs, attribution, and reproduction steps.
-View its [public property-gap demonstration](https://ipsitmohanty.github.io/odisha-municipal-fiscal-health-index/property-gap.html).
 
 ## Running it
 

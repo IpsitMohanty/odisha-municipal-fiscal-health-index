@@ -44,6 +44,7 @@ profiles/    charts and short notes for each city
 src/         rate_index.py, which rebuilds the ratings from the indicator file
 data_clean/  indicator definitions and the audit-status list
 property_gap/ synthetic footprint review and field-verification demonstration
+sql/        BigQuery SQL examples for rating changes, weak pillars, latest standing
 ```
 
 ## Running it

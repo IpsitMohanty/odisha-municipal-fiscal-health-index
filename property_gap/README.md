@@ -7,9 +7,11 @@ records. You'll end up with a ranked field list and a map.
 
 **synthetic tax records; not findings about Bhubaneswar**
 
+View the [public property-gap demonstration](https://ipsitmohanty.github.io/odisha-municipal-fiscal-health-index/property-gap.html).
+
 ## Screenshot
 
-![Study-area map with Google Open Buildings primary outlines, OSM comparison, and tiered synthetic field-verification flags](images/study_area_screen.jpg)
+[![Study-area map with Google Open Buildings primary outlines, OSM comparison, and tiered synthetic field-verification flags](images/study_area_screen.jpg)](https://ipsitmohanty.github.io/odisha-municipal-fiscal-health-index/property-gap.html)
 
 ## Run it
 

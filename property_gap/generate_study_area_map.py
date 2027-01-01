@@ -15,10 +15,15 @@ GOOGLE_METADATA_FILE = ROOT / "google_open_buildings_metadata.json"
 GOOGLE_REVIEW_GEOJSON_FILE = ROOT / "google_footprint_review.geojson"
 FIELD_VERIFICATION_GEOJSON_FILE = ROOT / "field_verification_tiers.geojson"
 MAP_FILE = ROOT / "study_area_map.html"
+PUBLIC_MAP_FILE = ROOT.parent / "docs" / "property-gap.html"
 
 OSM_ATTRIBUTION = "© OpenStreetMap contributors"
 OSM_LICENSE = "Open Database License (ODbL) 1.0"
 GOOGLE_ATTRIBUTION = "Google Open Buildings V3, Google Research, CC BY 4.0"
+PUBLIC_WARNING = (
+    "Demonstration only. Tax records are synthetic. Highlighted buildings "
+    "are not findings about any real property."
+)
 IMAGERY_ATTRIBUTION = (
     "Tiles © Esri — Source: Esri, Maxar, Earthstar Geographics, "
     "and the GIS User Community"
@@ -239,16 +244,67 @@ def main():
         [min(point[1] for point in all_coords), min(point[0] for point in all_coords)],
         [max(point[1] for point in all_coords), max(point[0] for point in all_coords)],
     ]
-    html = f"""<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Bhubaneswar study area — Google primary, OSM comparison</title>
-<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
-<style>html,body,#map{{height:100%;margin:0}}#note{{position:absolute;z-index:1000;top:10px;left:55px;max-width:440px;background:#fff;padding:9px 12px;border:1px solid #555;border-radius:4px;font:14px/1.45 Arial,sans-serif;box-shadow:0 1px 5px #666}}#note strong{{display:block}}</style></head>
-<body><div id="note"><strong>Bhubaneswar study area — Google primary; OSM comparison</strong>
+    def render_map(public_page):
+        map_title = (
+            "Property-gap field-verification demonstration — Bhubaneswar study area"
+            if public_page
+            else "Bhubaneswar study area — Google primary, OSM comparison"
+        )
+        panel = (
+            f"""<aside id="infoPanel"><p class="warning" role="alert">{PUBLIC_WARNING}</p>
+<details id="infoDetails" open><summary>About this demonstration and results</summary>
+<div class="infoBody"><p>This study area is a small bounding box, not a ward. Google Open Buildings V3 is the primary footprint layer; OSM is available for comparison.</p>
+<table class="results"><thead><tr><th>Measure</th><th>Original</th><th>Range across six seeds</th></tr></thead><tbody>
+<tr><td>Correct building match</td><td>86.1%</td><td>86.1–89.1%</td></tr>
+<tr><td>No-holding precision / recall</td><td>72.4% / 72.4%</td><td>72.4–86.8% / 72.4–86.8%</td></tr>
+<tr><td>Under-declaration precision</td><td>59.1%</td><td>59.1–69.0%</td></tr>
+<tr><td>Under-declaration recall</td><td>85.3%</td><td>85.3–93.7%</td></tr>
+</tbody></table>
+<p>These are sensitivity results on synthetic data, not real-world findings.</p>
+<a href="https://github.com/IpsitMohanty/odisha-municipal-fiscal-health-index/blob/main/property_gap/README.md">Read the property_gap README</a></div></details></aside>
+<div id="legend" aria-label="Map legend"><b>Map key</b><span><i class="swatch tier1"></i>Tier 1: unambiguous flagged building</span><span><i class="swatch tier2"></i>Tier 2: ambiguous flagged building</span><span><i class="swatch study"></i>Study-area box</span></div>"""
+            if public_page
+            else f"""<div id="note"><strong>Bhubaneswar study area — Google primary; OSM comparison</strong>
 Google Open Buildings V3: {google_count} polygons selected by centroid within the study box; {review_count} source-flagged for review. Field verification tiers: {field_tier_counts[1]} Tier 1 (green), {field_tier_counts[2]} Tier 2 (amber). OpenStreetMap comparison: {len(features)} ways ({closed_count} closed rings, {unclosed_count} open ways; {crossing_count} cross the query-box edge).
-OSM: <a href="https://www.openstreetmap.org/copyright">{OSM_ATTRIBUTION}</a>, ODbL 1.0. Google: <a href="https://creativecommons.org/licenses/by/4.0/">Google Open Buildings V3, CC BY 4.0</a>. Imagery: <a href="https://www.esri.com/en-us/legal/terms/master-agreement">Esri World Imagery terms</a>; tiles © Esri, Maxar, Earthstar Geographics and GIS User Community. Footprints are not legal property boundaries.</div><div id="map"></div>
+OSM: <a href="https://www.openstreetmap.org/copyright">{OSM_ATTRIBUTION}</a>, ODbL 1.0. Google: <a href="https://creativecommons.org/licenses/by/4.0/">Google Open Buildings V3, CC BY 4.0</a>. Imagery: <a href="https://www.esri.com/en-us/legal/terms/master-agreement">Esri World Imagery terms</a>; tiles © Esri, Maxar, Earthstar Geographics and GIS User Community. Footprints are not legal property boundaries.</div>"""
+        )
+        warning = PUBLIC_WARNING if public_page else ""
+        details_mobile = (
+            "if(window.matchMedia('(max-width:640px)').matches){document.getElementById('infoDetails').open=false;}"
+            if public_page
+            else ""
+        )
+        default_layers = (
+            "fieldLayer.addTo(map);bboxLayer.addTo(map);"
+            if public_page
+            else "googleLayer.addTo(map);buildingLayer.addTo(map);reviewLayer.addTo(map);fieldLayer.addTo(map);bboxLayer.addTo(map);"
+        )
+        return f"""<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{map_title}</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+<style>
+html,body,#map{{height:100%;margin:0}}body{{font:14px/1.45 system-ui,Arial,sans-serif}}
+#note{{position:absolute;z-index:1000;top:10px;left:55px;max-width:440px;background:#fff;padding:9px 12px;border:1px solid #555;border-radius:4px;box-shadow:0 1px 5px #666}}
+#note strong{{display:block}}
+#infoPanel{{position:absolute;z-index:1000;top:10px;left:55px;width:min(470px,calc(100vw - 70px));max-height:70vh;overflow:auto}}
+#infoPanel .warning{{margin:0 0 6px;padding:12px;background:#fff0d6;border:2px solid #9b1c1c;border-left-width:8px;border-radius:6px;color:#681111;font-size:1rem;font-weight:800;box-shadow:0 1px 5px #555}}
+#infoPanel details{{background:#fff;border:1px solid #555;border-radius:6px;box-shadow:0 1px 5px #666}}
+#infoPanel summary{{cursor:pointer;padding:9px 12px;font-weight:700}}
+.infoBody{{padding:0 12px 12px}}.infoBody p{{margin:.5em 0}}
+.results{{border-collapse:collapse;width:100%;font-size:.84rem}}.results th,.results td{{padding:5px;text-align:left;border-bottom:1px solid #ccc}}
+#legend{{position:absolute;z-index:1000;bottom:32px;left:10px;display:grid;gap:4px;max-width:calc(100vw - 110px);padding:8px 10px;background:#fff;border:1px solid #555;border-radius:5px;box-shadow:0 1px 5px #666;font-size:12px}}
+.swatch{{display:inline-block;width:13px;height:13px;margin-right:6px;vertical-align:-2px;border:2px solid}}
+.tier1{{background:#00e676;border-color:#00b85f}}.tier2{{background:#ff9800;border-color:#df7600}}.study{{background:transparent;border-color:#d3b000;border-style:dashed}}
+.leaflet-control-attribution{{max-width:calc(100vw - 20px);white-space:normal}}
+@media(max-width:640px){{#infoPanel{{top:8px;left:48px;right:8px;width:auto;max-height:62vh}}#infoPanel .warning{{font-size:.88rem;padding:9px}}#legend{{bottom:34px;left:8px;font-size:11px;max-width:calc(100vw - 100px)}}.leaflet-control-attribution{{font-size:9px;line-height:1.2}}}}
+</style></head>
+<body>{panel}<div id="map"></div>
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
 <script>
+const publicPage={str(public_page).lower()};
+const publicWarning={escape_script_json(warning)};
+const warningSuffix=publicWarning?'<br><strong>'+publicWarning+'</strong>':'';
 const footprints={escape_script_json(geojson)};
 const googleFootprints={escape_script_json(google_geojson)};
 const googleReviewFootprints={escape_script_json(review_geojson)};
@@ -257,17 +313,23 @@ const bbox={escape_script_json(bbox_bounds)};
 const mapBounds={escape_script_json(map_bounds)};
 const map=L.map('map');
 L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{{z}}/{{y}}/{{x}}',{{maxZoom:19,attribution:'{IMAGERY_ATTRIBUTION_HTML}'}}).addTo(map);
+if(publicPage){{map.attributionControl.addAttribution('<a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a> (ODbL 1.0) | Google Open Buildings V3, Google Research, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>');}}
 map.fitBounds(mapBounds);
-const buildingLayer=L.geoJSON(footprints,{{style:{{color:'#00ffff',weight:2,opacity:1,fillColor:'#00bcd4',fillOpacity:0.16}},onEachFeature:(feature,layer)=>{{const p=feature.properties||{{}};layer.bindPopup('OSM comparison way/'+p.osm_id+'<br>building='+p.building+(p.name?'<br>'+p.name:''));}}}});
-const overlayLayers={{'Google Open Buildings V3 — primary':L.geoJSON(googleFootprints,{{style:{{color:'#ff3b30',weight:2,opacity:1,fillColor:'#ff6b5e',fillOpacity:0.12}},onEachFeature:(feature,layer)=>{{const p=feature.properties||{{}};layer.bindPopup('Google Open Buildings V3<br>confidence='+p.confidence+'<br>area='+p.area_in_meters+' m²');}}}}).addTo(map),'OpenStreetMap — comparison':buildingLayer.addTo(map)}};
-if(googleReviewFootprints){{overlayLayers['Google polygons flagged for review']=L.geoJSON(googleReviewFootprints,{{style:{{color:'#d000ff',weight:3,opacity:1,fillColor:'#d000ff',fillOpacity:0.2}},onEachFeature:(feature,layer)=>{{const p=feature.properties||{{}};layer.bindPopup((p.google_id||'Google footprint')+'<br>Review flags: '+(p.review_flags||'none'));}}}}).addTo(map);}}
-if(fieldVerificationTiers){{overlayLayers['Field verification tiers (T1 green / T2 amber)']=L.geoJSON(fieldVerificationTiers,{{style:(feature)=>{{const tier=feature.properties.priority_tier;const color=tier===1?'#00e676':'#ff9800';return{{color,weight:4,opacity:1,fillColor:color,fillOpacity:0.24}};}},onEachFeature:(feature,layer)=>{{const p=feature.properties||{{}};layer.bindPopup((p.tier_label||'Field verification')+'<br>'+p.google_building_id+'<br>Gap flags: '+(p.gap_flags||'none')+'<br>Source review flags: '+(p.source_review_flags||'none'));}}}}).addTo(map);}}
-const bboxLayer=L.rectangle(bbox,{{color:'#ffdf00',weight:2,opacity:1,fill:false,dashArray:'8 6'}}).addTo(map);
-overlayLayers['Study-area query box']=bboxLayer;
-L.control.layers(null,overlayLayers,{{collapsed:false}}).addTo(map);
+const buildingLayer=L.geoJSON(footprints,{{style:{{color:'#00ffff',weight:2,opacity:1,fillColor:'#00bcd4',fillOpacity:0.16}},onEachFeature:(feature,layer)=>{{const p=feature.properties||{{}};layer.bindPopup('OSM comparison way/'+p.osm_id+'<br>building='+p.building+(p.name?'<br>'+p.name:'')+warningSuffix);}}}});
+const googleLayer=L.geoJSON(googleFootprints,{{style:{{color:'#ff3b30',weight:2,opacity:1,fillColor:'#ff6b5e',fillOpacity:0.12}},onEachFeature:(feature,layer)=>{{const p=feature.properties||{{}};layer.bindPopup('Google Open Buildings V3<br>confidence='+p.confidence+'<br>area='+p.area_in_meters+' m²'+warningSuffix);}}}});
+const reviewLayer=L.geoJSON(googleReviewFootprints,{{style:{{color:'#d000ff',weight:3,opacity:1,fillColor:'#d000ff',fillOpacity:0.2}},onEachFeature:(feature,layer)=>{{const p=feature.properties||{{}};layer.bindPopup((p.google_id||'Google footprint')+'<br>Review flags: '+(p.review_flags||'none')+warningSuffix);}}}});
+const fieldLayer=L.geoJSON(fieldVerificationTiers,{{style:(feature)=>{{const tier=feature.properties.priority_tier;const color=tier===1?'#00e676':'#ff9800';return{{color,weight:4,opacity:1,fillColor:color,fillOpacity:0.24}};}},onEachFeature:(feature,layer)=>{{const p=feature.properties||{{}};layer.bindPopup((p.tier_label||'Field verification')+'<br>'+p.google_building_id+'<br>Gap flags: '+(p.gap_flags||'none')+'<br>Source review flags: '+(p.source_review_flags||'none')+warningSuffix);}}}});
+const bboxLayer=L.rectangle(bbox,{{color:'#ffdf00',weight:2,opacity:1,fill:false,dashArray:'8 6'}});
+const overlayLayers={{'Google Open Buildings V3 — primary':googleLayer,'OpenStreetMap — comparison':buildingLayer,'Google polygons flagged for review':reviewLayer,'Field verification tiers (T1 green / T2 amber)':fieldLayer,'Study-area query box':bboxLayer}};
+{default_layers}
+L.control.layers(null,overlayLayers,{{collapsed:publicPage}}).addTo(map);
+{details_mobile}
 </script></body></html>
 """
-    write_text_if_changed(MAP_FILE, html)
+
+    write_text_if_changed(MAP_FILE, render_map(False))
+    PUBLIC_MAP_FILE.parent.mkdir(parents=True, exist_ok=True)
+    write_text_if_changed(PUBLIC_MAP_FILE, render_map(True))
 
     relation_count = sum(
         1 for element in relations.get("elements", []) if element.get("type") == "relation"

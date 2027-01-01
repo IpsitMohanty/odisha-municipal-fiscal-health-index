@@ -35,6 +35,7 @@ property_gap/ synthetic footprint review and field-verification demonstration
 
 See the [property-gap module README](property_gap/README.md) for its methods,
 synthetic-only outputs, attribution, and reproduction steps.
+View its [public property-gap demonstration](https://ipsitmohanty.github.io/odisha-municipal-fiscal-health-index/property-gap.html).
 
 ## Running it
 
